@@ -1,0 +1,13 @@
+# BEGIN TERRAFORM MANAGED BLOCK
+"apiVersion": "backstage.io/v1alpha1"
+"kind": "Location"
+"metadata":
+  "annotations":
+    "github.com/project-slug": "LiveRamp/habu-confidential-container-samples"
+    "github.com/team-slug": "LiveRamp/habu-infra-admin"
+  "description": "Repo of Azure Kubernetes service based sample implementations leveraging
+    Azure Confidential Computing Nodes."
+  "name": "habu-confidential-container-samples"
+  "tags": []
+"spec": {}
+# END TERRAFORM MANAGED BLOCK
